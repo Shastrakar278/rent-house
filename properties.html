@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Properties</title>
+
+<style>
+body{font-family:Arial;background:#eef2f7;margin:0}
+.nav{background:#333;color:white;padding:15px;text-align:center}
+.grid{display:flex;gap:20px;justify-content:center;margin:30px;flex-wrap:wrap}
+.card{background:white;width:250px;padding:10px;border-radius:10px;cursor:pointer}
+.card img{width:100%;height:150px;object-fit:cover}
+</style>
+</head>
+
+<body>
+
+<script>
+// FLOW PROTECTION
+if(!sessionStorage.getItem("login_done")){
+alert("Login required");
+window.location.href="login.html";
+}
+</script>
+
+<div class="nav">
+<h2>Properties</h2>
+</div>
+
+<div class="grid">
+
+<div class="card" onclick="go()">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+<h3>2 BHK Apartment</h3>
+<p>₹12000</p>
+</div>
+
+<div class="card" onclick="go()">
+<img src="https://images.unsplash.com/photo-1560184897-502a475f7a0d">
+<h3>1 BHK Flat</h3>
+<p>₹8000</p>
+</div>
+
+</div>
+
+<script>
+function go(){
+window.location.href="property-details.html";
+}
+</script>
+
+<script src="chatbot.js"></script>
+</body>
+</html>

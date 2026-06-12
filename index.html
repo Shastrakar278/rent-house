@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Property Rental System</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+/* HERO IMAGE */
+.hero{
+background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+background-size:cover;
+background-position:center;
+height:350px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:32px;
+font-weight:bold;
+text-shadow:2px 2px 10px black;
+}
+
+/* CONTAINER */
+.container{
+text-align:center;
+margin-top:40px;
+}
+
+button{
+padding:14px 22px;
+margin:12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.signup{
+background:#28a745;
+color:white;
+}
+
+.admin{
+background:#333;
+color:white;
+}
+
+button:hover{
+transform:scale(1.05);
+opacity:0.9;
+}
+
+.text{
+margin-top:20px;
+color:#444;
+font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+// 🔥 ALWAYS START FLOW FROM INDEX
+sessionStorage.clear();
+sessionStorage.setItem("from_index","true");
+</script>
+
+<!-- HEADER -->
+<div class="hero">
+Find Your Dream Home 🏡
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+<h2>Welcome to Property Rental System</h2>
+
+<div class="text">
+Start your journey here
+</div>
+
+<!-- FLOW START -->
+<button class="signup" onclick="goSignup()">Signup</button>
+<button class="admin" onclick="goAdmin()">Admin Login</button>
+
+</div>
+
+<script>
+function goSignup(){
+window.location.href="signup.html";
+}
+
+function goAdmin(){
+window.location.href="admin.html";
+}
+</script>
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="pqEDw6faUaHXZ1cj7MdWb";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+<!-- CHATBOT -->
+<script src="chatbot.js"></script>
+
+</body>
+</html>

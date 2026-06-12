@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<style>
+body{font-family:Arial;background:#f4f4f4;margin:0}
+.box{width:320px;margin:80px auto;background:white;padding:20px;text-align:center;border-radius:10px}
+input{width:90%;padding:10px;margin:8px 0}
+button{padding:10px;background:blue;color:white;border:none;cursor:pointer}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Login</h2>
+
+<input id="email" placeholder="Email">
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+</div>
+
+<script>
+// FLOW CHECK
+if(!sessionStorage.getItem("signup_done")){
+alert("Please signup first");
+window.location.href="signup.html";
+}
+
+function login(){
+if(!email.value || !pass.value){
+alert("Fill all fields");
+return;
+}
+
+sessionStorage.setItem("login_done","true");
+
+alert("Login successful");
+window.location.href="properties.html";
+}
+</script>
+
+<script src="chatbot.js"></script>
+</body>
+</html>

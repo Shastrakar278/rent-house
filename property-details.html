@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Property Details</title>
+
+<style>
+body{
+font-family:Arial;
+background:#eef2f7;
+margin:0;
+}
+
+/* CARD */
+.box{
+width:420px;
+margin:50px auto;
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* IMAGES */
+.images img{
+width:100%;
+height:220px;
+border-radius:10px;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+/* TEXT */
+h2{margin:10px 0}
+p{margin:5px 0;color:#444}
+
+/* SELLER */
+.seller{
+background:#f1f1f1;
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+}
+
+/* INPUT */
+input{
+width:90%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+/* BUTTONS */
+button{
+width:100%;
+padding:10px;
+margin-top:8px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+.book{background:green;color:white}
+.back{background:#333;color:white}
+
+.book:hover{background:#1e7e34}
+.back:hover{opacity:0.8}
+</style>
+</head>
+
+<body>
+
+<!-- 🔒 FLOW PROTECTION -->
+<script>
+if(!sessionStorage.getItem("login_done")){
+alert("Unauthorized access ❌ Please login first");
+window.location.href="login.html";
+}
+</script>
+
+<div class="box">
+
+<h2>🏡 Luxury 2 BHK Apartment</h2>
+
+<!-- IMAGES -->
+<div class="images">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+<img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+<img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92">
+</div>
+
+<p><b>📍 Location:</b> Nagpur, Maharashtra</p>
+<p><b>💰 Price:</b> ₹12,000 / month</p>
+
+<!-- SELLER -->
+<div class="seller">
+<p><b>👤 Owner:</b> Rahul Sharma</p>
+<p><b>📞 Contact:</b> +91 9876543210</p>
+</div>
+
+<hr>
+
+<h3>Book Property</h3>
+
+<!-- USER FORM -->
+<input id="uname" type="text" placeholder="Your Name">
+<input id="umobile" type="number" placeholder="Your Mobile Number">
+
+<button class="book" onclick="bookNow()">Book Now</button>
+
+<button class="back" onclick="goBack()">Back to Properties</button>
+
+</div>
+
+<script>
+function bookNow(){
+
+let name = document.getElementById("uname").value;
+let mobile = document.getElementById("umobile").value;
+
+if(name === "" || mobile === ""){
+alert("Please fill all details ❗");
+return;
+}
+
+/* SAVE BOOKING */
+sessionStorage.setItem("booking_done","true");
+
+alert("Booking Sent Successfully ✅ Owner will contact you soon.");
+}
+
+function goBack(){
+window.location.href="properties.html";
+}
+</script>
+
+<!-- CHATBOT -->
+<script src="chatbot.js"></script>
+
+</body>
+</html>
